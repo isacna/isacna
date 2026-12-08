@@ -79,7 +79,7 @@ try {
   const c = data.user.contributionsCollection;
   contributions = {
     total: c.contributionCalendar.totalContributions,
-    commits: c.totalCommitContributions + c.restrictedContributionsCount,
+    private: c.restrictedContributionsCount,
     prs: c.totalPullRequestContributions,
   };
 } catch (err) {
@@ -92,7 +92,7 @@ const stats = [
   ...(contributions
     ? [
         ["Contribuições/ano", contributions.total],
-        ["Commits/ano", contributions.commits],
+        ["Privadas/ano", contributions.private],
       ]
     : []),
 ];
