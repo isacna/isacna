@@ -9,7 +9,13 @@
 - 🛠️ Back-end com **Node.js** e **TypeScript**: APIs, SDKs, microsserviços e integrações
 - 🤖 **Agentes de IA**: automações, chatbots, MCP e fluxos com LLMs
 - 🐳 Infra e entrega com **Docker**, Prisma e bancos SQL/NoSQL
-- 🎓 Pós-graduado em **Desenvolvimento Full Stack**
+
+💼 Minha trajetória completa está no [**LinkedIn**](https://www.linkedin.com/in/isac-alves/).
+
+## 🎓 Formação
+
+- **Pós-graduação Lato Sensu (Especialização) em Desenvolvimento Full Stack** — PUCRS (Pontifícia Universidade Católica do Rio Grande do Sul)
+- **Tecnologia em Análise e Desenvolvimento de Sistemas (CST)** — Cruzeiro do Sul Virtual
 
 ## 🧰 Stack
 
