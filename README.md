@@ -1,21 +1,6 @@
 ![my-repository](https://user-images.githubusercontent.com/70695712/204538686-3e60a8ca-4943-4fa8-88b1-00248d4d99ae.png)
 
-### Olá! Eu sou o Isac 👋
-
-**Desenvolvedor Full Stack há mais de 5 anos**, construindo produtos web, APIs e integrações de ponta a ponta — do banco de dados à interface, e cada vez mais com **agentes de IA** no meio do caminho.
-
-- 🚀 **+5 anos** desenvolvendo software em produção
-- ⚛️ Front-end com **Next.js**, **React** e **Tailwind CSS**
-- 🛠️ Back-end com **Node.js** e **TypeScript**: APIs, SDKs, microsserviços e integrações
-- 🤖 **Agentes de IA**: automações, chatbots, MCP e fluxos com LLMs
-- 🐳 Infra e entrega com **Docker**, Prisma e bancos SQL/NoSQL
-
-💼 Minha trajetória completa está no [**LinkedIn**](https://www.linkedin.com/in/isac-alves/).
-
-## 🎓 Formação
-
-- **Pós-graduação Lato Sensu (Especialização) em Desenvolvimento Full Stack** — PUCRS (Pontifícia Universidade Católica do Rio Grande do Sul)
-- **Tecnologia em Análise e Desenvolvimento de Sistemas (CST)** — Cruzeiro do Sul Virtual
+Construindo produtos web, APIs e integrações de ponta a ponta — do banco de dados à interface, orquestrando **agentes de IA** no meio do caminho.
 
 ## 🧰 Stack
 
