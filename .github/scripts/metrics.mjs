@@ -38,10 +38,15 @@ async function paginate(url) {
   return all;
 }
 
+// Contribuições: usa a visão pública do perfil (CONTRIB_TOKEN = GITHUB_TOKEN do Actions),
+// que inclui as contribuições privadas anonimizadas, inclusive em organizações.
+// O token fine-grained só enxerga a própria conta e subestimaria esse número.
+const CONTRIB_TOKEN = process.env.CONTRIB_TOKEN || TOKEN;
+
 async function graphql(query, variables) {
   const res = await fetch("https://api.github.com/graphql", {
     method: "POST",
-    headers,
+    headers: { ...headers, Authorization: `Bearer ${CONTRIB_TOKEN}` },
     body: JSON.stringify({ query, variables }),
   });
   const body = await res.json();

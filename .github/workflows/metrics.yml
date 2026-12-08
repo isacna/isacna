@@ -28,6 +28,7 @@ jobs:
           # Token pessoal fine-grained, somente leitura (Contents + Metadata), salvo em Settings > Secrets
           METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
           METRICS_USER: isacna
+          CONTRIB_TOKEN: ${{ github.token }}
         run: node .github/scripts/metrics.mjs
 
       - name: Commit se mudou
