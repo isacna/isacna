@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="190" viewBox="0 0 495 190" role="img" aria-label="Métricas do GitHub de isacna">
+  <style>
+    text { font-family: 'Segoe UI', Ubuntu, 'Helvetica Neue', Sans-Serif; }
+    .title { font-size: 18px; font-weight: 600; fill: #ff6e96; }
+    .value { font-size: 22px; font-weight: 700; fill: #f8f8f2; }
+    .label { font-size: 11.5px; fill: #79dafa; }
+    .section { font-size: 13px; font-weight: 600; fill: #ff6e96; }
+    .lang { font-size: 13px; fill: #f8f8f2; }
+    .pct { fill: #a5a5b7; }
+  </style>
+  <rect x="0.5" y="0.5" rx="4.5" width="494" height="189" fill="#282a36" stroke="#e4e2e2" stroke-opacity="0"/>
+  <text class="title" x="25" y="35">Métricas do GitHub (inclui privados)</text>
+  <g transform="translate(25.0,60)">
+      <text class="value" y="0">17</text>
+      <text class="label" y="20">Repositórios</text></g><g transform="translate(136.3,60)">
+      <text class="value" y="0">12</text>
+      <text class="label" y="20">Privados</text></g><g transform="translate(247.5,60)">
+      <text class="value" y="0">430</text>
+      <text class="label" y="20">Contribuições/ano</text></g><g transform="translate(358.8,60)">
+      <text class="value" y="0">397</text>
+      <text class="label" y="20">Commits/ano</text></g>
+  <text class="section" x="25" y="112">Linguagens mais usadas</text>
+  <clipPath id="bar"><rect x="25" y="122" width="445" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#bar)"><rect x="25.00" y="122" width="402.72" height="8" fill="#3178c6"/><rect x="427.72" y="122" width="39.68" height="8" fill="#f1e05a"/></g>
+  <g transform="translate(25,154)">
+      <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
+      <text class="lang" x="16" y="0">TypeScript <tspan class="pct">90.5%</tspan></text></g><g transform="translate(247.5,154)">
+      <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
+      <text class="lang" x="16" y="0">JavaScript <tspan class="pct">8.9%</tspan></text></g>
+</svg>
