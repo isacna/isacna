@@ -15,9 +15,9 @@
       <text class="label" y="20">Repositórios</text></g><g transform="translate(136.3,60)">
       <text class="value" y="0">12</text>
       <text class="label" y="20">Privados</text></g><g transform="translate(247.5,60)">
-      <text class="value" y="0">431</text>
+      <text class="value" y="0">5.707</text>
       <text class="label" y="20">Contribuições/ano</text></g><g transform="translate(358.8,60)">
-      <text class="value" y="0">259</text>
+      <text class="value" y="0">5.533</text>
       <text class="label" y="20">Privadas/ano</text></g>
   <text class="section" x="25" y="112">Linguagens mais usadas</text>
   <clipPath id="bar"><rect x="25" y="122" width="445" height="8" rx="4"/></clipPath>
