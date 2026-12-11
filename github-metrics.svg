@@ -15,18 +15,18 @@
       <text class="label" y="20">Repositórios</text></g><g transform="translate(136.3,60)">
       <text class="value" y="0">12</text>
       <text class="label" y="20">Privados</text></g><g transform="translate(247.5,60)">
-      <text class="value" y="0">5.730</text>
+      <text class="value" y="0">5.783</text>
       <text class="label" y="20">Contribuições/ano</text></g><g transform="translate(358.8,60)">
       <text class="value" y="0">5.533</text>
       <text class="label" y="20">Privadas/ano</text></g>
   <text class="section" x="25" y="112">Linguagens mais usadas</text>
   <clipPath id="bar"><rect x="25" y="122" width="445" height="8" rx="4"/></clipPath>
-  <g clip-path="url(#bar)"><rect x="25.00" y="122" width="398.62" height="8" fill="#3178c6"/><rect x="423.62" y="122" width="39.51" height="8" fill="#f1e05a"/><rect x="463.13" y="122" width="6.56" height="8" fill="#00ADD8"/></g>
+  <g clip-path="url(#bar)"><rect x="25.00" y="122" width="402.89" height="8" fill="#3178c6"/><rect x="427.89" y="122" width="36.02" height="8" fill="#f1e05a"/><rect x="463.91" y="122" width="5.82" height="8" fill="#00ADD8"/></g>
   <g transform="translate(25,154)">
       <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
-      <text class="lang" x="16" y="0">TypeScript <tspan class="pct">89.6%</tspan></text></g><g transform="translate(247.5,154)">
+      <text class="lang" x="16" y="0">TypeScript <tspan class="pct">90.5%</tspan></text></g><g transform="translate(247.5,154)">
       <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
-      <text class="lang" x="16" y="0">JavaScript <tspan class="pct">8.9%</tspan></text></g><g transform="translate(25,178)">
+      <text class="lang" x="16" y="0">JavaScript <tspan class="pct">8.1%</tspan></text></g><g transform="translate(25,178)">
       <circle cx="5" cy="-4" r="5" fill="#00ADD8"/>
-      <text class="lang" x="16" y="0">Go <tspan class="pct">1.5%</tspan></text></g>
+      <text class="lang" x="16" y="0">Go <tspan class="pct">1.3%</tspan></text></g>
 </svg>
